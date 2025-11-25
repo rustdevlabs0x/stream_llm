@@ -1,0 +1,8 @@
+django
+Django==5.0.3
+langchain==0.1.11 
+langchain-community==0.0.26 
+langchain-openai==0.0.8 
+channels==4.0.0 
+daphne==4.1.0 
+python-dotenv==1.0.1

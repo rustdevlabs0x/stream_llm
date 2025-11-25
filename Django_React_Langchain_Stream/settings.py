@@ -36,7 +36,9 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
+    'daphne',
     'django.contrib.staticfiles',
+    'langchain_stream'
 ]
 
 MIDDLEWARE = [
@@ -66,8 +68,8 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'Django_React_Langchain_Stream.wsgi.application'
-
+# WSGI_APPLICATION = 'Django_React_Langchain_Stream.wsgi.application'
+ASGI_APPLICATION = 'Django_React_Langchain_Stream.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
